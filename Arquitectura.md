@@ -1,1 +1,1 @@
-Documentación de arquitectura del proyecto
+# Documentación de arquitectura del proyecto
